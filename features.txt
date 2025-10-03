@@ -1,0 +1,7 @@
+An MCP (Model Context Protocol) server that provides AI assistants with access to Iconify's extensive collection of over 200,000 open source vector icons from 200+ icon sets.
+
+Features
+Get all icon sets: Browse all available icon collections
+Get specific icon set: Retrieve detailed information about a specific icon set
+Search icons: Search through icons with flexible query parameters
+Get icon data: Retrieve specific icon data with usage examples for popular frameworks

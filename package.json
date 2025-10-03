@@ -1,0 +1,39 @@
+{
+  "name": "@osmansiddiquer/iconify-mcp",
+  "version": "1.0.1",
+  "description": "MCP server for accessing Iconify's 200,000+ open source icons",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "iconify-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "iconify",
+    "icons",
+    "model-context-protocol"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@vitest/coverage-v8": "^2.1.8",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
